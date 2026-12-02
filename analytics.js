@@ -2,7 +2,7 @@
    Set GA_ID to the GA4 Measurement ID (G-XXXXXXX) once the property exists.
    Until then nothing loads and nothing is tracked. */
 (function(){
-  var GA_ID = '';
+  var GA_ID = 'G-KJC7HJMKTD';
   if(!GA_ID) return;
   var s=document.createElement('script');s.async=true;s.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID;document.head.appendChild(s);
   window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};
